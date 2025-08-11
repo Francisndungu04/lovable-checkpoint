@@ -1,0 +1,16 @@
+// src/App.tsx
+import React from "react";
+
+export default function App() {
+  return (
+    <main className="flex flex-col items-center justify-center min-h-screen bg-gradient-to-br from-blue-600 to-purple-700 text-white px-6">
+      <h1 className="text-6xl font-extrabold mb-4">Francis Ndungu</h1>
+      <p className="text-xl max-w-xl text-center mb-8">
+        Frontend Developer passionate about creating interactive, beautiful web experiences.
+      </p>
+      <button className="bg-white text-blue-700 font-semibold px-6 py-3 rounded-md hover:bg-blue-100 transition">
+        View My Projects
+      </button>
+    </main>
+  );
+}
